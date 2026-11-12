@@ -1,0 +1,38 @@
+
+# .NET build outputs
+**/bin/
+**/obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Visual Studio Code
+.vscode/
+
+# Angular / Node.js
+**/node_modules/
+**/dist/
+**/.angular/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+**/appsettings.Development.json
+
+# Logs
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Test results
+**/TestResults/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
