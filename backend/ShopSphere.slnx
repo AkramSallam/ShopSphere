@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ShopSphere.API/ShopSphere.API.csproj" />
+  <Project Path="ShopSphere.Business/ShopSphere.Business.csproj" />
+  <Project Path="ShopSphere.DataAccess/ShopSphere.DataAccess.csproj" />
+  <Project Path="ShopSphere.Domain/ShopSphere.Domain.csproj" />
+</Solution>
