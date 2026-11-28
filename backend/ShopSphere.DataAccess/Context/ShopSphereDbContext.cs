@@ -1,5 +1,5 @@
 using Microsoft.EntityFrameworkCore;
-
+using ShopSphere.Domain.Entities;
 namespace ShopSphere.DataAccess.Context;
 
 public class ShopSphereDbContext : DbContext
@@ -9,4 +9,5 @@ public class ShopSphereDbContext : DbContext
         : base(options)
     {
     }
+    public DbSet<Product> Products { get; set; }
 }
