@@ -9,9 +9,4 @@ public class ShopSphereDbContext : DbContext
         : base(options)
     {
     }
-
-    public async Task<bool> CanConnectAsync()
-    {
-        return await Database.CanConnectAsync();
-    }
 }
